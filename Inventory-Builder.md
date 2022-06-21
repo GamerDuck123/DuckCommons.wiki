@@ -1,4 +1,3 @@
-# Inventory Builder
 The inventory builder is meant as a lightweight, fast, and easy-to-use alternative to the default methods from spigot
 
 ### Create a new inventory
