@@ -67,7 +67,7 @@ Listener listener = new Listener() {
 	    UUID uuid = UUID.fromString(e.getCurrentItem().getItemMeta().getPersistentDataContainer().get(key, PersistentDataType.STRING));
 	    if (itemID == uuid) {
 		p.sendMessage("Clicked Item: " + item.getType().toString());
-		p..closeInventory();
+		p.closeInventory();
 	    }
 	}
     }
