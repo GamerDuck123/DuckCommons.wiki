@@ -81,3 +81,6 @@ PLUGIN.getServer().getPluginManager().registerEvents(listener, PLUGIN);
 Both sets of code will produce this inventory:
 
 ![Screenshot_3](https://user-images.githubusercontent.com/30637585/174714731-878c1183-6fc9-45c8-abd4-d379980dbd5f.png)
+
+### Speed
+![image](https://user-images.githubusercontent.com/30637585/174716162-bd29bf63-7a71-4d8b-b207-687268f005b4.png)
